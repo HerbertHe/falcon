@@ -1,11 +1,11 @@
 import {
-  AgentCallParameters,
-  AgentStreamParameters,
   ToolLoopAgent,
-  ToolSet,
+  type AgentCallParameters,
+  type AgentStreamParameters,
+  type ToolSet,
 } from "ai";
 
-import { IFalconAgentOptions } from "../types";
+import type { IFalconAgentOptions } from "../types";
 
 class FalconAgent {
   /**
